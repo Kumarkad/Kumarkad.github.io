@@ -340,12 +340,26 @@ img { max-width: 100%; display: block; }
   background: linear-gradient(135deg, var(--accent), var(--cyan));
 }
 
+.profile-crop {
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #f8fafc;
+}
+
 .profile-img, .profile-fallback {
   width: 100%;
   height: 100%;
   border-radius: 999px;
-  object-fit: cover;
   background: var(--bg);
+}
+
+.profile-img {
+  object-fit: cover;
+  object-position: 48% 18%;
+  transform: scale(1.42);
+  transform-origin: 48% 23%;
 }
 
 .profile-fallback {
