@@ -1,71 +1,484 @@
 <!DOCTYPE html>
-<html lang="en" >
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <title>KUMAR's - Personal website</title>
-  <meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width">
-<meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no">
-<link href='https://fonts.googleapis.com/css?family=Bree+Serif' rel='stylesheet' type='text/css'>
-<link rel="stylesheet"         href="https://fonts.googleapis.com/css?family=Tangerine">
-<link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css' rel='stylesheet' type='text/css'><link rel="stylesheet" href="./style.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kumar Kad — AI/ML Engineer | GraphRAG, Agents &amp; Scalable Cloud Systems</title>
+  <meta name="description" content="Kumar Kad — AI/ML Engineer with 2.4+ years of production experience building GraphRAG, LangGraph agentic workflows, Whisper ASR compliance pipelines, and high-concurrency AWS/Azure backends." />
+  <meta property="og:title" content="Kumar Kad — AI/ML Engineer" />
+  <meta property="og:description" content="Building scalable GraphRAG, LangGraph agents, NLP pipelines, and 5,000-concurrency cloud backends." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kumarkad.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-<html lang="en" data-theme="dark">
-<!-- partial:index.partial.html -->
-<body onload="myFunction()">
-<div id="loading"></div>
-<div class="wrapper">
-<button class="mode">Light</button>
-<div class ="visit-count"><h3>Visitors :  <span id="visits"></span> </h3></div>
-  <h4>Hi there! I am</h4>
-  <h1>KUMAR KAD</h1><span>i &nbsp;</span><span class="text"></span><span class="cursor">|</span>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo" aria-label="Kumar Kad Home">
+        <span class="brand-mark">KK</span>
+        <span class="brand-name">Kumar Kad</span>
+      </a>
 
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-<div class="projects">
-<div class="upcoming-projects">Upcoming Projects</div>
-<img src="img/coming_soon.png">
-</div>
+      <div class="nav-actions">
+        <a class="nav-pill-link" href="https://kumarkad.github.io/ai-engineer-roadmap/study_guide.html" target="_blank" rel="noopener">
+          AI Study Hub ↗
+        </a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light or dark theme" title="Toggle theme">
+          ☀️
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
 
+    <!-- Mobile / Tablet Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#about" class="drawer-link">About</a>
+      <a href="#projects" class="drawer-link">Projects</a>
+      <a href="#experience" class="drawer-link">Experience</a>
+      <a href="#skills" class="drawer-link">Skills</a>
+      <a href="#education" class="drawer-link">Education</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+      <a href="https://kumarkad.github.io/ai-engineer-roadmap/study_guide.html" target="_blank" rel="noopener" class="drawer-link accent">
+        AI Engineer Study Hub (202 Concepts) ↗
+      </a>
+    </div>
+  </header>
 
-<div class="skills">
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill">
+            <span class="pulse-dot"></span>
+            AI/ML Engineer · Centralogic Pvt Ltd · Pune, India
+          </div>
+          <p class="hero-kicker">Hi there, I'm</p>
+          <h1 class="hero-title">Kumar Kad</h1>
+          <div class="typing-row" aria-live="polite">
+            <span class="typing-prefix">I build </span>
+            <span class="typing-text" id="typingText">production AI &amp; GraphRAG systems</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+          <p class="hero-bio">
+            AI/ML Engineer with <strong>2.4+ years</strong> of experience architecting scalable backend microservices,
+            production RAG &amp; GraphRAG pipelines, and autonomous LangGraph agentic workflows across
+            <strong>AWS</strong> and <strong>Azure</strong> cloud environments.
+          </p>
 
-<div class="cover-photo">
-<img src="img/profile.png" class="profile"/>
-</div>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            <a href="https://github.com/Kumarkad" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+          </div>
+        </div>
 
-<div class="profile-name">Kumar Kad</div>
-<p class="about">Hello!! I am <strong>Kumar Kad</strong> currently <ins>completed</ins> my <ins>diploma</ins> and now heading towards pursuing degree in my dream subject which is non-other than,<b>computer</b>.</p>
-<p class="about1">primarily, i completed my 3 years of technical education which is also known as <ins>diploma</ins>.. therefore, accordingly, i came across very important and crucial languages and subjects of computer...these 6 semesters of computer studies and learning its whole thing lead a very good impact on my knowledge.</p>
-<h2><ins>subjects and language's i came across are:</ins></h2>
-<ul>
-<li>Python </li>
-<li>'C' language</li>
-<li>'C++' language</li>
-<li>Java</li>
-<li>Advanced Java</li>
-<li>Html</li>
-<li>css</li>
-<li>VB.net</li>
-<li>sql</li>
-<li>Javascript</li>
-<li>PHP</li>
-</ul><br><h4>and still many more to come..!</h4>
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-ring">
+              <img src="img/profile.png" alt="Kumar Kad — AI/ML Engineer" class="profile-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+              <div class="profile-fallback" style="display:none;" aria-hidden="true">KK</div>
+            </div>
+            <div class="profile-meta">
+              <div class="profile-role">AI/ML Engineer</div>
+              <div class="profile-loc">Pune, India · B.E. Computer Engg (2024)</div>
+            </div>
+            <div class="profile-tags">
+              <span>LangGraph</span>
+              <span>GraphRAG</span>
+              <span>FastAPI</span>
+              <span>AWS ECS</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
+      <!-- Impact Metrics Bar -->
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <div class="metric-value">2.4+ Yrs</div>
+            <div class="metric-label">Production AI/ML &amp; Backend Experience</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">95%</div>
+            <div class="metric-label">Compute Cost Cut via Code Optimization</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">5,000</div>
+            <div class="metric-label">Concurrent Requests on Async JWT APIs</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">97%</div>
+            <div class="metric-label">CatBoost Churn Prediction Accuracy</div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</div>
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">About Me</span>
+          <h2>Turning Complex LLMs &amp; Data into Reliable Production Systems</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <p>
+              I specialize in bridging cutting-edge generative AI with rock-solid backend engineering. Over the past
+              <strong>2.4+ years at Centralogic Pvt Ltd</strong>, I've designed and shipped multi-agent systems,
+              Neo4j-backed GraphRAG assistants, omnichannel NLP classifiers, and Whisper ASR compliance auditors
+              serving enterprise clients including <strong>FedEx</strong>, <strong>eXp Realty</strong>, and <strong>CentraJob</strong>.
+            </p>
+            <p>
+              My focus goes beyond prototypes: zero-downtime PostgreSQL migrations, rate-limit orchestration
+              (20s cooldown per 3,000 LLM calls), async FastAPI / Node.js / .NET microservices, and observable
+              cloud deployments on AWS ECS, Lambda, and Azure AI Foundry.
+            </p>
+          </div>
+          <div class="highlights-card">
+            <h3>Core Engineering Strengths</h3>
+            <ul class="check-list">
+              <li><strong>Agentic &amp; GraphRAG Workflows:</strong> LangGraph stateful orchestration, Neo4j knowledge graphs, and function calling.</li>
+              <li><strong>High-Scale Async Backends:</strong> Python FastAPI, Node.js, C# (.NET), JWT auth, and 5,000+ concurrent request handling.</li>
+              <li><strong>Cost &amp; Latency Engineering:</strong> 95% compute cost reduction, 35% faster GraphRAG queries, 30–50% workflow efficiency gains.</li>
+              <li><strong>Cloud MLOps &amp; Observability:</strong> AWS (ECS, Lambda, S3, CloudWatch, API Gateway), Docker, LangSmith, uv, and n8n.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <div class="social">
-  
- <a href="mailto:kumarkad03@gmail.com" target="_blank"><i class="fa fa-envelope"></i></a><a href="https://github.com/Kumarkad" target="_blank"><i class="fa fa-github-square"></i></a><a href="https://api.whatsapp.com/send?phone=917875185100&text=Hii..."><i class="fa fa-whatsapp"></i></a></div>
-</div>
+    <!-- Projects Showcase -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head row-between">
+          <div>
+            <span class="section-eyebrow">Featured Work</span>
+            <h2>Production Systems &amp; AI Projects</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-pill active" data-filter="all">All (7)</button>
+            <button class="filter-pill" data-filter="agents">LLM &amp; Agents</button>
+            <button class="filter-pill" data-filter="rag">RAG &amp; NLP</button>
+            <button class="filter-pill" data-filter="ml">ML &amp; Voice</button>
+            <button class="filter-pill" data-filter="opensource">Open Source</button>
+          </div>
+        </div>
 
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: FedEx Enterprise GraphRAG -->
+          <article class="project-card" data-category="rag agents" data-project="graphrag">
+            <div class="project-thumb">
+              <img src="img/project-graphrag.jpg" alt="Enterprise GraphRAG Assistant architecture illustration" loading="lazy" />
+              <span class="impact-badge">-35% Query Latency</span>
+            </div>
+            <div class="project-body">
+              <div class="project-org">FedEx · Centralogic</div>
+              <h3>Enterprise GraphRAG Assistant</h3>
+              <p>Conversational interface over complex interconnected enterprise databases using LangGraph, FastAPI, Neo4j GraphRAG, and Node.js microservices.</p>
+              <div class="tech-tags">
+                <span>LangGraph</span><span>Neo4j</span><span>FastAPI</span><span>Node.js</span>
+              </div>
+              <button class="card-detail-btn" onclick="openProjectModal('graphrag')">View Architecture &amp; Impact →</button>
+            </div>
+          </article>
 
-</div>
-<!-- partial -->
-  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js'></script><script  src="./script.js"></script>
-<script async src="https://api.countapi.xyz/hit/kumarkad.github.io/08b38c28-bc75-42fd-8c24-c6b28b00e9a1?callback=websiteVisits"></script>
+          <!-- Project 2: FedEx Intent Classification -->
+          <article class="project-card" data-category="rag" data-project="intent">
+            <div class="project-thumb">
+              <img src="img/project-intent.jpg" alt="Omnichannel Intent Classification Engine illustration" loading="lazy" />
+              <span class="impact-badge">+30% Efficiency</span>
+            </div>
+            <div class="project-body">
+              <div class="project-org">FedEx · Centralogic</div>
+              <h3>Omnichannel Intent Classification</h3>
+              <p>High-volume classification engine across calls, emails, and social media with L1/L2 domain ontology, 20s/3,000-req rate-limit control, and zero-downtime Postgres migration.</p>
+              <div class="tech-tags">
+                <span>Python</span><span>PostgreSQL</span><span>LLMs</span><span>Rate Limiting</span>
+              </div>
+              <button class="card-detail-btn" onclick="openProjectModal('intent')">View Architecture &amp; Impact →</button>
+            </div>
+          </article>
+
+          <!-- Project 3: eXp Realty Compliance AI Auditor -->
+          <article class="project-card" data-category="ml" data-project="compliance">
+            <div class="project-thumb">
+              <img src="img/project-compliance.jpg" alt="Compliance AI Auditor Whisper ASR illustration" loading="lazy" />
+              <span class="impact-badge">-95% Compute Cost</span>
+            </div>
+            <div class="project-body">
+              <div class="project-org">eXp Realty · Centralogic</div>
+              <h3>Compliance AI Auditor (Whisper ASR)</h3>
+              <p>Automated regulatory compliance and red-flag detection pipeline transcribing and auditing real estate support calls/media, cutting manual QA by 40%.</p>
+              <div class="tech-tags">
+                <span>Whisper ASR</span><span>LLMs</span><span>Python</span><span>Optimization</span>
+              </div>
+              <button class="card-detail-btn" onclick="openProjectModal('compliance')">View Architecture &amp; Impact →</button>
+            </div>
+          </article>
+
+          <!-- Project 4: eXp Realty Churn & Forecasting -->
+          <article class="project-card" data-category="ml" data-project="churn">
+            <div class="project-thumb">
+              <img src="img/project-churn.jpg" alt="Agent Churn and ARIMA Time Series Forecasting illustration" loading="lazy" />
+              <span class="impact-badge">97% Accuracy</span>
+            </div>
+            <div class="project-body">
+              <div class="project-org">eXp Realty · Centralogic</div>
+              <h3>Agent Risk &amp; Churn Forecasting</h3>
+              <p>Predictive churn modeling achieving 97% accuracy with CatBoost paired with ARIMA time-series forecasting for long-term retention strategy.</p>
+              <div class="tech-tags">
+                <span>CatBoost</span><span>ARIMA</span><span>Scikit-Learn</span><span>Pandas</span>
+              </div>
+              <button class="card-detail-btn" onclick="openProjectModal('churn')">View Architecture &amp; Impact →</button>
+            </div>
+          </article>
+
+          <!-- Project 5: CentraJob AI Interviewer -->
+          <article class="project-card" data-category="agents" data-project="interviewer">
+            <div class="project-thumb">
+              <img src="img/project-interviewer.jpg" alt="Autonomous AI Interviewer platform illustration" loading="lazy" />
+              <span class="impact-badge">-40% Manual Overhead</span>
+            </div>
+            <div class="project-body">
+              <div class="project-org">CentraJob · Centralogic</div>
+              <h3>Autonomous AI Interviewer</h3>
+              <p>Real-time candidate evaluation agent built with LangGraph, Azure AI Foundry, and a secure .NET backend managing candidate profiles, scoring, and telemetry.</p>
+              <div class="tech-tags">
+                <span>LangGraph</span><span>Azure AI Foundry</span><span>C# (.NET)</span><span>SQL</span>
+              </div>
+              <button class="card-detail-btn" onclick="openProjectModal('interviewer')">View Architecture &amp; Impact →</button>
+            </div>
+          </article>
+
+          <!-- Project 6: Agentic API Chatbot -->
+          <article class="project-card" data-category="agents" data-project="agentic">
+            <div class="project-thumb">
+              <img src="img/project-agentic.jpg" alt="Agentic API Chatbot and n8n workflow illustration" loading="lazy" />
+              <span class="impact-badge">-50% Manual Ops</span>
+            </div>
+            <div class="project-body">
+              <div class="project-org">Centralogic · Automation</div>
+              <h3>Agentic API Chatbot &amp; n8n</h3>
+              <p>Autonomous tool-calling agent built with LangChain, LangGraph, OpenAI, and Gemini to map natural language intents to external APIs and multi-step n8n workflows.</p>
+              <div class="tech-tags">
+                <span>OpenAI</span><span>Gemini</span><span>n8n</span><span>Function Calling</span>
+              </div>
+              <button class="card-detail-btn" onclick="openProjectModal('agentic')">View Architecture &amp; Impact →</button>
+            </div>
+          </article>
+
+          <!-- Project 7: Open Source AI Engineer Roadmap & Study Hub -->
+          <article class="project-card" data-category="opensource rag agents" data-project="roadmap">
+            <div class="project-thumb">
+              <img src="img/project-roadmap.jpg" alt="AI Engineer Roadmap and 202-Concept Study Hub visual" loading="lazy" />
+              <span class="impact-badge">Live · 202 Concepts</span>
+            </div>
+            <div class="project-body">
+              <div class="project-org">Open Source · GitHub Pages</div>
+              <h3>AI Engineer Roadmap &amp; Study Hub</h3>
+              <p>Interactive 202-concept AI engineering study guide and 12-week tracker with plain-English explanations, analogies, code examples, and synced local progress.</p>
+              <div class="tech-tags">
+                <span>LLMs</span><span>RAG</span><span>Agents</span><span>Evals &amp; Security</span>
+              </div>
+              <div class="card-links-row">
+                <a class="card-live-link" href="https://kumarkad.github.io/ai-engineer-roadmap/study_guide.html" target="_blank" rel="noopener">Live Site ↗</a>
+                <a class="card-repo-link" href="https://github.com/Kumarkad/ai-engineer-roadmap" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Cloud Infrastructure -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Experience</span>
+          <h2>Work History &amp; Cloud Scale</h2>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3>AI/ML Engineer — Centralogic Pvt Ltd</h3>
+              <div class="timeline-loc">Pune, India</div>
+            </div>
+            <span class="timeline-date">Feb 2024 – Present (2.4+ Years)</span>
+          </div>
+
+          <div class="exp-highlights-grid">
+            <div class="exp-item">
+              <h4>Enterprise GraphRAG &amp; NLP (FedEx)</h4>
+              <p>Delivered Neo4j + LangGraph GraphRAG assistant (-35% latency) and omnichannel L1/L2 intent classifier (+30% efficiency) with 20s/3,000-call rate-limit handling and zero-downtime Postgres migration.</p>
+            </div>
+            <div class="exp-item">
+              <h4>Compliance ASR &amp; Churn ML (eXp Realty)</h4>
+              <p>Engineered Whisper ASR compliance auditor (-40% manual QA, -95% compute cost) and CatBoost + ARIMA churn predictor (97% accuracy).</p>
+            </div>
+            <div class="exp-item">
+              <h4>Autonomous Agents (CentraJob &amp; API Bots)</h4>
+              <p>Built LangGraph + Azure AI Foundry interviewing agent with .NET telemetry (-40% screening overhead) and n8n function-calling API chatbot (-50% manual interventions).</p>
+            </div>
+            <div class="exp-item">
+              <h4>Backend Orchestration &amp; Cloud Infra</h4>
+              <p>Architected async JWT APIs handling up to <strong>5,000 concurrent requests</strong> and managed MLOps deployments across <strong>AWS ECS, Lambda, S3, API Gateway</strong>, and <strong>CloudWatch</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Tech Stack</span>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>🤖 AI &amp; Machine Learning</h3>
+            <div class="skill-chips">
+              <span>LangChain</span><span>LangGraph</span><span>RAG &amp; GraphRAG</span><span>OpenAI</span>
+              <span>Gemini</span><span>Azure AI Foundry</span><span>Ollama</span><span>LangSmith</span>
+              <span>Hugging Face</span><span>Whisper (ASR)</span><span>CatBoost</span><span>ARIMA Time Series</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>⚡ Backend &amp; Databases</h3>
+            <div class="skill-chips">
+              <span>Python (Async)</span><span>FastAPI</span><span>Node.js</span><span>C# (.NET)</span>
+              <span>JWT Auth</span><span>PostgreSQL</span><span>Neo4j</span><span>MongoDB</span>
+              <span>Databricks</span><span>CosmosDB</span><span>DynamoDB</span><span>SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>☁️ Cloud, DevOps &amp; Automation</h3>
+            <div class="skill-chips">
+              <span>AWS ECS</span><span>AWS Lambda</span><span>AWS S3</span><span>CloudWatch</span>
+              <span>API Gateway</span><span>Azure</span><span>Docker</span><span>uv</span>
+              <span>MLOps</span><span>n8n</span><span>Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>📊 Data &amp; ML Libraries</h3>
+            <div class="skill-chips">
+              <span>Scikit-Learn</span><span>TensorFlow</span><span>NumPy</span><span>Pandas</span>
+              <span>Matplotlib</span><span>Streamlit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Education</span>
+          <h2>Academic Background</h2>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon" aria-hidden="true">🎓</div>
+          <div class="edu-info">
+            <h3>Bachelor of Engineering in Computer Engineering</h3>
+            <p class="edu-school">PVG College of Engineering (Savitribai Phule Pune University — SPPU)</p>
+            <p class="edu-meta">Nashik, India · Graduated 2024</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <span class="section-eyebrow">Let's Connect</span>
+            <h2>Open to Senior AI/ML &amp; Backend Opportunities</h2>
+            <p>Want to collaborate on GraphRAG, agentic workflows, or scalable AI systems? Reach out directly via email, GitHub, or WhatsApp.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-card" href="mailto:kumarkad03@gmail.com">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <small>Email</small>
+                <strong>kumarkad03@gmail.com</strong>
+              </div>
+            </a>
+            <a class="contact-card" href="https://github.com/Kumarkad" target="_blank" rel="noopener">
+              <span class="contact-icon">💻</span>
+              <div>
+                <small>GitHub</small>
+                <strong>github.com/Kumarkad</strong>
+              </div>
+            </a>
+            <a class="contact-card" href="https://api.whatsapp.com/send?phone=917875185100&text=Hi%20Kumar!" target="_blank" rel="noopener">
+              <span class="contact-icon">💬</span>
+              <div>
+                <small>Phone / WhatsApp</small>
+                <strong>+91 78751 85100</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="yearSpan">2026</span> Kumar Kad · Built with clean HTML, CSS &amp; JS</span>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="https://kumarkad.github.io/ai-engineer-roadmap/" target="_blank" rel="noopener">AI Study Hub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">✕</button>
+      <img id="modalImg" src="" alt="" class="modal-hero-img" />
+      <div class="modal-content">
+        <div class="modal-meta">
+          <span class="project-org" id="modalOrg"></span>
+          <span class="impact-badge static" id="modalImpact"></span>
+        </div>
+        <h3 id="modalTitle"></h3>
+        <p id="modalSummary"></p>
+        <h4>Key Engineering Highlights</h4>
+        <ul id="modalBullets" class="check-list"></ul>
+        <div class="tech-tags" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
 </body>
 </html>
